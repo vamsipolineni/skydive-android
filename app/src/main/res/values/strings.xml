@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Skydive Agent</string>
+    <string name="accessibility_service_label">Skydive Screen Control</string>
+    <string name="accessibility_service_description">Allows Skydive Agent to read the visible UI hierarchy and perform taps, swipes, and text input that you ask for.</string>
+</resources>
