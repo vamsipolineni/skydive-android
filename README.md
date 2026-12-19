@@ -1,4 +1,4 @@
-# Skydive Agent (Android)
+# PoVa Dive (Android)
 
 A pure on-device Android screen-control agent inspired by ChatGPT Skydive. It runs with **no backend server**: your phone calls the Gemini API directly using an API key stored locally with `EncryptedSharedPreferences`.
 
@@ -20,8 +20,8 @@ A pure on-device Android screen-control agent inspired by ChatGPT Skydive. It ru
 4. Press **Run** to install the debug app.
 
 ## First-Time Setup on Your Phone
-1. Open **Skydive Agent**.
-2. Enable **Accessibility Service → Skydive Screen Control**.
+1. Open **PoVa Dive**.
+2. Enable **Accessibility Service → PoVa Dive Screen Control**.
    - On Android 13+, if sideloaded APK settings are greyed out, go to **App info → ⋮ → Allow restricted settings** first, then return to Accessibility settings.
 3. Grant **Display Over Other Apps**.
 4. Grant **Microphone** (and Notifications on Android 13+).

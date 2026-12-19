@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Skydive Agent</string>
-    <string name="accessibility_service_label">Skydive Screen Control</string>
-    <string name="accessibility_service_description">Allows Skydive Agent to read the visible UI hierarchy and perform taps, swipes, and text input that you ask for.</string>
+    <string name="app_name">PoVa Dive</string>
+    <string name="accessibility_service_label">PoVa Dive Screen Control</string>
+    <string name="accessibility_service_description">Allows PoVa Dive to read the visible UI hierarchy and perform taps, swipes, and text input that you ask for.</string>
 </resources>

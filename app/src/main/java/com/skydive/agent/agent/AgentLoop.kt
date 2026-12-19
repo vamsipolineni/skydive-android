@@ -32,13 +32,13 @@ class AgentLoop(
         cancelled = false
         val apiKey = prefs.geminiApiKey
         if (apiKey.isBlank()) {
-            callbacks.onError("Add your Gemini API key in the Skydive app first.")
+            callbacks.onError("Add your Gemini API key in the PoVa Dive app first.")
             return
         }
 
         val service = SkydiveAccessibilityService.instance
         if (service == null) {
-            callbacks.onError("Enable Skydive Screen Control in Accessibility settings.")
+            callbacks.onError("Enable PoVa Dive Screen Control in Accessibility settings.")
             return
         }
 

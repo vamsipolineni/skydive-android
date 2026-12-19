@@ -114,7 +114,7 @@ class SkydiveOverlayService : Service() {
             PendingIntent.FLAG_IMMUTABLE
         )
         return NotificationCompat.Builder(this, CHANNEL_ID)
-            .setContentTitle("Skydive Agent active")
+            .setContentTitle("PoVa Dive active")
             .setContentText("Floating control pill is on screen")
             .setSmallIcon(android.R.drawable.ic_btn_speak_now)
             .setContentIntent(openApp)
@@ -150,7 +150,7 @@ class SkydiveOverlayService : Service() {
         }
 
         val status = TextView(this).apply {
-            text = "Skydive ready"
+            text = "PoVa Dive ready"
             setTextColor(Color.WHITE)
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f)
             maxLines = 2
@@ -159,7 +159,7 @@ class SkydiveOverlayService : Service() {
         container.addView(status)
 
         val input = EditText(this).apply {
-            hint = "Tell Skydive what to do…"
+            hint = "Tell PoVa Dive what to do…"
             setHintTextColor(Color.parseColor("#9CA3AF"))
             setTextColor(Color.WHITE)
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 13f)

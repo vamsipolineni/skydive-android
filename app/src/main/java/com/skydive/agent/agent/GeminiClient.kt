@@ -32,7 +32,7 @@ class GeminiClient {
                 "https://generativelanguage.googleapis.com/v1beta/models/$model:generateContent?key=$apiKey"
 
             val systemPrompt = """
-                You are Skydive, an Android screen-control AI agent.
+                You are PoVa Dive, an Android screen-control AI agent.
                 Your job is to complete the user's goal by choosing ONE next action per turn.
                 You receive the current UI element tree (with exact pixel centers @(x,y) and screen size ${screenWidth}x${screenHeight}), and optionally a screenshot of the screen.
 

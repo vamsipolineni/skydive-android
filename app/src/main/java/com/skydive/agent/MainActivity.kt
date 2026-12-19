@@ -118,7 +118,7 @@ private fun SetupScreen(prefs: SecurePrefs) {
         verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
         Text(
-            text = "Skydive Agent",
+            text = "PoVa Dive",
             style = MaterialTheme.typography.headlineMedium,
             fontWeight = FontWeight.Bold
         )
